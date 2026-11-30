@@ -64,4 +64,4 @@ DocuMind AI is a Python web app built with **Streamlit** and the **Groq API**. I
 ## Author
 
 **M. Zain Khan**  
-- LinkedIn: [://linkedin.com](https://www.://linkedin.com/m-zainkhan)  
+- LinkedIn: https://www.linkedin.com/in/m-zainkhan/
