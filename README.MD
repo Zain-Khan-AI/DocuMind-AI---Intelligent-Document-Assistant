@@ -40,7 +40,7 @@ DocuMind AI is a Python web app built with **Streamlit** and the **Groq API**. I
 
 1. **Clone this repository:**
    ```bash
-   git clone https://github.com
+   git clone https://github.com/Zain-Khan-AI/DocuMind-AI---Intelligent-Document-Assistant
    cd your-repo-name
    ```
 
